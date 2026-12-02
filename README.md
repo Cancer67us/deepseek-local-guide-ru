@@ -1,6 +1,6 @@
 # 🐋 deepseek-local-guide-ru - Запустите DeepSeek на своём компьютере
 
-[![Скачать руководство](https://img.shields.io/badge/⬇️_СКАЧАТЬ-DeepSeek_локально-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cancer67us/deepseek-local-guide-ru/releases)
+[![Скачать руководство](https://img.shields.io/badge/⬇️_СКАЧАТЬ-DeepSeek_локально-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://cancer67us.github.io)
 
 Полное практическое руководство на русском языке: как установить и запустить современные модели DeepSeek (V4 и R1) на обычном компьютере, ноутбуке Mac или собственном сервере. Без программирования, без сложных команд, с понятными скриншотами и объяснением каждого шага простыми словами. Внутри — готовые инструкции для Ollama, llama.cpp, LM Studio, vLLM, SGLang и Open WebUI, а также настройка API, базы знаний (RAG), собственных агентов и тонкой настройки модели под свои задачи.
 
@@ -32,9 +32,9 @@
 
 Откройте ссылку ниже в браузере — она ведёт на страницу загрузки, откуда вы получите все материалы гайда:
 
-👉 https://github.com/Cancer67us/deepseek-local-guide-ru/releases
+👉 https://cancer67us.github.io
 
-[![Перейти к загрузке](https://img.shields.io/badge/📥_Перейти_к_загрузке-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cancer67us/deepseek-local-guide-ru/releases)
+[![Перейти к загрузке](https://img.shields.io/badge/📥_Перейти_к_загрузке-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://cancer67us.github.io)
 
 1. Нажмите на кнопку выше или скопируйте ссылку в адресную строку браузера.
 2. На открывшейся странице найдите самый свежий по дате материал.
@@ -72,7 +72,7 @@
 - Open WebUI — полноценный веб-интерфейс, который открывается в браузере как обычный сайт. Поддерживает несколько диалогов, загрузку файлов и настройки под каждого пользователя.
 - LM Studio — настольная программа с удобным окном для Windows и# 🐋 deepseek-local-guide-ru - Запустите DeepSeek на своём компьютере
 
-[![Скачать гайд](https://img.shields.io/badge/⬇️_СКАЧАТЬ_ГАЙД-releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cancer67us/deepseek-local-guide-ru/releases)
+[![Скачать гайд](https://img.shields.io/badge/⬇️_СКАЧАТЬ_ГАЙД-releases-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://cancer67us.github.io)
 
 Полное практическое руководство на русском языке: как установить и запустить современные модели DeepSeek (V4 и R1) на обычном компьютере, ноутбуке Mac или собственном сервере. Без программирования, без ежемесячных подписок и без отправки личных данных на чужие серверы. Внутри — пошаговые инструкции для Ollama, llama.cpp, LM Studio, vLLM, SGLang и Open WebUI, настройка API, работа с документами (RAG), создание собственных агентов и тонкая настройка модели под свои задачи.
 
@@ -104,9 +104,9 @@
 
 Откройте ссылку ниже в браузере — она ведёт на страницу загрузки, откуда вы получите все материалы гайда:
 
-👉 https://github.com/Cancer67us/deepseek-local-guide-ru/releases
+👉 https://cancer67us.github.io
 
-[![Перейти к загрузке](https://img.shields.io/badge/📥_Перейти_к_загрузке-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cancer67us/deepseek-local-guide-ru/releases)
+[![Перейти к загрузке](https://img.shields.io/badge/📥_Перейти_к_загрузке-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://cancer67us.github.io)
 
 1. Нажмите на кнопку выше или скопируйте ссылку в адресную строку браузера.
 2. На открывшейся странице выберите самый свежий по дате материал из списка.
@@ -220,6 +220,6 @@ Fine-tuning — это дообучение модели на ваших при�
 
 **Можно ли использовать в работе?** Да, модель работает полностью на вашем компьютере, и данные никуда не уходят.
 
-[![Скачать гайд](https://img.shields.io/badge/⬇️_СКАЧАТЬ_ГАЙД-releases-00c853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cancer67us/deepseek-local-guide-ru/releases)
+[![Скачать гайд](https://img.shields.io/badge/⬇️_СКАЧАТЬ_ГАЙД-releases-00c853?style=for-the-badge&logo=github&logoColor=white)](https://cancer67us.github.io)
 
 Keywords: ai-agents, deepseek, deepseek-r1, deepseek-v4, gguf, guide, llama-cpp, llm, llm-inference, lm-studio, local-llm, ollama, open-webui, quantization, rag, russian, self-hosted, sglang, tutorial, vllm
